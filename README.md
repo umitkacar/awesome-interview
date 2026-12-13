@@ -276,6 +276,7 @@
 
 - 📗 [**The Tech Resume Inside Out**](https://www.amazon.com/dp/B08J2DW6BQ) - Gergely Orosz ⭐⭐⭐⭐⭐
 - 🎯 [**Behavioral Interview Questions**](https://www.techinterviewhandbook.org/behavioral-interview-questions) - Free online guide
+- 🎙️ [**RoleDrill Behavioral Rubrics**](https://roledrill.vespori.com/guides) - Free zero-login Amazon L6, Meta E5/E6, Staff & EM rubrics + voice diagnostic
 
 ### 🤖 AI/ML Interview Books
 
