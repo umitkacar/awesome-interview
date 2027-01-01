@@ -512,6 +512,7 @@ ml_interview_topics = {
 | [**Tech Interview Handbook**](https://github.com/yangshun/tech-interview-handbook) | 100K+ ⭐ | Complete handbook |
 | [**Coding Interview University**](https://github.com/jwasham/coding-interview-university) | 280K+ ⭐ | Multi-month study plan |
 | [**System Design Resources**](https://github.com/ashishps1/awesome-system-design-resources) | 15K+ ⭐ | Curated SD resources |
+| [**Interview Prep Resources**](https://github.com/clozo-ai/interview-prep-resources) | New ⭐ | 46 worked guides: system design breakdowns and behavioural answer scripts |
 
 ### 💰 Salary Negotiation
 
